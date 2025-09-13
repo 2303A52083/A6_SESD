@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LMS Factory Method Demo</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>LMS Factory Method Demo</h1>
+    <p>Create LMS users dynamically using the Factory Method pattern.</p>
+  </header>
+
+  <main>
+    <div class="factory-card">
+      <label for="userType">Select User Type:</label>
+      <select id="userType">
+        <option value="Student">Student</option>
+        <option value="Teacher">Teacher</option>
+        <option value="Admin">Admin</option>
+      </select>
+      <button onclick="createUser()">Create User</button>
+      <p id="output"></p>
+    </div>
+  </main>
+
+  <footer>
+    <p>Made by Humera Nuzhat - LMS Factory Method Example</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
